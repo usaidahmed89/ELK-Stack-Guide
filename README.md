@@ -6,6 +6,5 @@ A beginner tutorial for building a native (no Docker) log monitoring system with
 
 **You will build:** system and demo application log collection, secure storage, and a dashboard with System Logs Over Time, Logs by Host and Logs by Process.
 
-**Contents:** `configs/` (Filebeat and Logstash), `scripts/` (start and stop), `screenshots/` (add your own).
 
 This is a single-machine learning project, not a production deployment.
