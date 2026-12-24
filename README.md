@@ -1,10 +1,11 @@
 # ELK Stack Log Monitoring on Kali Linux
 
-A beginner tutorial for building a native (no Docker) log monitoring system with Elasticsearch, Logstash, Kibana and Filebeat 9.5.6.
+A from-scratch tutorial using Elasticsearch, Logstash, Kibana and Filebeat 9.5.6.
 
-## 👉 [Follow the step-by-step GUIDE.md](GUIDE.md)
+## 👉 [Read the step-by-step GUIDE.md](GUIDE.md)
 
-**You will build:** system and demo application log collection, secure storage, and a dashboard with System Logs Over Time, Logs by Host and Logs by Process.
+Start with a fresh Kali Linux installation. All packages come from the official Elastic repository, and you create every configuration file yourself. This repository is documentation only; you do not need to download anything from it.
 
+**You will build:** the **Kali System Monitoring Dashboard** with System Logs Over Time, Logs by Host and Logs by Process.
 
 This is a single-machine learning project, not a production deployment.
