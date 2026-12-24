@@ -362,10 +362,6 @@ systemctl is-active kibana && curl -I http://localhost:5601
 
 Open `http://localhost:5601` and log in as **`elastic`** (not `kibana_system`).
 
-> 📸 **Screenshot to capture:** The login page with no password visible. Name it `login-screen.png`.
-
-> 📸 **Screenshot to capture:** The Kibana home page. Name it `kibana-home.png`.
-
 ## 9. Prepare the Index and Logstash Account
 
 ### Step 9.1: Create the index template
@@ -726,7 +722,6 @@ sudo curl --cacert /etc/elasticsearch/certs/http_ca.crt -u elastic "https://127.
 
 **Expected (illustrative):** your test events. **If empty:** widen the time range and generate the events again.
 
-> 📸 **Screenshot to capture:** The test events in Discover. Name it `discover.png`.
 
 ## 14. Build the Dashboard
 
@@ -743,8 +738,6 @@ Open **Dashboards → Create dashboard**, add a visualization (Lens), select `sy
 3. Save the dashboard as **`Kali System Monitoring Dashboard`**.
 
 **Verify:** run `logger "ELKLAB dashboard test"`, wait and click **Refresh**. All three charts should show data. One computer gives one host bar.
-
-> 📸 **Screenshot to capture:** The full dashboard with its time range. Name it `kibana-dashboard.png`.
 
 ## 15. Start and Stop the Stack
 
